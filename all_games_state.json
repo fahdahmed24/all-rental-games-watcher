@@ -1,11 +1,5 @@
 {
   "games": {
-    "phantom blade zero": {
-      "title": "Phantom Blade Zero",
-      "status": "Unknown",
-      "price": "450 EGP, 560 EGP, 700 EGP",
-      "details": "مؤجّر حالياً جديد GENERAL Phantom Blade Zero من 350 ج.م لـ14 يوم طريقة اللعب برايمري PS5 سكندري مدة الإيجار 14 يوم 450 EGP 21 يوم 560 EGP 30 يوم 700 EGP السعر 450 EGP + تأمين مسترد 50% أبلغني عند التوفر اكسب ٩٠٠ نقطة ولاء ×2 يُسترد مبلغ التأمين بعد انتهاء مدة الإيجار، وإزالة اللعبة من جهازك، وإرسال تأكيد الإزالة لنا."
-    },
     "ninja gaiden 4": {
       "title": "Ninja Gaiden 4",
       "status": "Unknown",
@@ -446,6 +440,6 @@
     }
   },
   "pending_changes": [],
-  "last_checked": "2026-12-22T18:47:12.523304+00:00",
+  "last_checked": "2026-12-22T23:29:42.287169+00:00",
   "last_report": "2026-12-22T17:21:27.766567+00:00"
 }
